@@ -36,6 +36,7 @@ Default cipher suite used during negotiation is TLS_ECDHE_RSA_WITH_AES_128_GCM_S
 ## Mutual Authentication Key Generation
 Below diagram shows the keys and certificates deployed in server and client.
 
+
 Commands used to generate CA, Server and Client certificate, keys are:
 
 `Openssl> genrsa -des3 -out ca.key 2048`
@@ -70,12 +71,13 @@ Crypto Server exposes 1 types of resources and HTTP-POST operation is only allow
 The URI (named: “/api/crypto”) is used as a crypto operation resource. When an HTTP ‘POST’ is sent for this URI, the Crypto Server responds with a JSON containing the desired crypto operation output.
 
 ## Request
-`JSON for encryption request using AES-256-CTR is:`
-`{ `
-`type: 'encrypt',`
-`algo: 'aes-256-ctr',`
-`text: 'A1B2C3D4E5G6A1B2C3D4E5G6' `
-`}`
+JSON for encryption request using AES-256-CTR is:
+
+`{
+type: 'encrypt',
+algo: 'aes-256-ctr',
+text: 'A1B2C3D4E5G6A1B2C3D4E5G6' 
+}`
 
 _JSON for encryption request using AES-256-CTR is_:
 
@@ -88,11 +90,11 @@ _JSON for encryption request using AES-256-CTR is_:
 Other options for algo is aes-256-cbc.
 
 ## Response
-JSON for any valid response is:
+`JSON for any valid response is:
 { 
 message: success message / error message,
 data: cipher or decipher data
-}
+}`
 
 Here ‘data’ is optional and in case of error JSON will contain only message.
 
