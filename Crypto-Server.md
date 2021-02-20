@@ -95,7 +95,7 @@ data: cipher or decipher data
 
 Here ‘data’ is optional and in case of error JSON will contain only message.
 
-## Assumptions
+# Assumptions
 Following assumptions are considered during implementation.
 * Crypto Server will generate the keys for cipher and decipher using a constant salt/seed. It is not provided by the client.
 * From the available symmetric algorithms (like DES, 3DES, AES, …) AES is chosen.
