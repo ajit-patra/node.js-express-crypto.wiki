@@ -77,12 +77,12 @@ The URI (named: “/api/crypto”) is used as a crypto operation resource. When 
 `text: 'A1B2C3D4E5G6A1B2C3D4E5G6' `
 `}`
 
-JSON for encryption request using AES-256-CTR is:
-`{ 
+_JSON for encryption request using AES-256-CTR is_:
+{ 
    type: 'decrypt',
    algo: 'aes-256-ctr',
    text: '2ba125a5edb74c0a2c336ef54fc0e39b8e0f7bc9dd8a1cdf'
-}`
+}
 
 Other options for algo is aes-256-cbc.
 
