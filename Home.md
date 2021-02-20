@@ -78,11 +78,12 @@ The URI (named: “/api/crypto”) is used as a crypto operation resource. When 
 `}`
 
 _JSON for encryption request using AES-256-CTR is_:
-{ 
+
+`{ 
    type: 'decrypt',
    algo: 'aes-256-ctr',
    text: '2ba125a5edb74c0a2c336ef54fc0e39b8e0f7bc9dd8a1cdf'
-}
+}`
 
 Other options for algo is aes-256-cbc.
 
@@ -103,6 +104,3 @@ Following assumptions are considered during implementation.
 * No authentication is needed at application layer. E.g. user management.
 * HTTP header used Transfer-Encoding as 'chunked'.
 * Error handling is done for all flows.
-
-
-
